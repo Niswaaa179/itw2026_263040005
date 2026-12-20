@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    .kotak1 {
+      width: 150px;
+      height: 150px;
+      background-color: palevioletred;
+      border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    }
+
+    .kotak2{
+      width: 150px;
+      height: 150px;
+      margin:auto;
+      /*background-color: lightcoral;*/
+      /*position: fixed;*/
+      /*opacity: 0.8;*/
+      background-color: rgba(5, 14, 87, 0.8);
+    }
+
+    .kotak3 {
+      width: 200px;
+      height: 200px;
+      background-color: lightblue;
+      /*box-shadow: [inset] <x-offset> <y-offset> <blur> <color>;*/
+      transition: 1s;
+      border-radius: 10px;
+    }
+
+    .kotak3:hover{
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+      transform: translateY(-10px);
+    }
+    
+    h3{
+      font-size: 50px;
+      text-align: center;
+      font-family: 'Courier New', Courier, monospace;
+      text-shadow: 3px 3px 0 pink, 6px 6px 0 lightblue, 9px 9px 0 lightgreen, 12px 12px 0 yellow;
+    }
+
+    .kotak4 {
+      width: 200px;
+      height: 200px;
+      margin: auto;
+      background-color: lightblue;
+      background-image: linear-gradient(to right, rgb(92, 0, 10) 50%, lightpink 50%, lightyellow 50%);
+    }
+
+    h4{
+      font-size: 80px;
+      text-align: center;
+      font-family: 'Courier New', Courier, monospace;
+      background-image: linear-gradient(to right, pink, lightblue, yellow);
+      background-clip: text;
+      color: transparent;
+    }
+
+    .kotak4:hover{
+      background-image: linear-gradient(to right, lightblue, lightgreen, yellow);
+    }
+  </style> 
+
+</head>
+<body>
+  <div class="kotak1"></div>
+  <div class="kotak2"></div>
+  <p>
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestiae asperiores, beatae saepe possimus, deleniti quaerat incidunt et recusandae dolor dolorem necessitatibus voluptas adipisci numquam eos, at obcaecati dolorum. Numquam, error.
+  </p>
+  <div class="kotak3"></div>
+  <h3>Niswaaa</h3>
+  <div class="kotak4"></div>
+  <h4>Niswaaa</h4>
+</body>
+
+</html>
